@@ -1,0 +1,20 @@
+# Local state, historical snapshots and machine-specific audit evidence
+/cache/
+/audit/
+/config/backup-*/
+/config/repair-backup-*/
+/.repair.*/
+/brew-age-gate.md
+
+# Local credentials and generated files
+.env
+.env.*
+*.pem
+*.key
+*.bak
+*.log
+*.lock
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
